@@ -1,0 +1,6 @@
+qa agent test file
+purpose: verify qa branch push flow
+checklist:
+- branch created
+- file committed
+- push completed
